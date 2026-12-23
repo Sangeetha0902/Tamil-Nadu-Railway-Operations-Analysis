@@ -1,0 +1,387 @@
+train_number,train_name,MON,TUE,WED,THU,FRI,SAT,SUN,total_running_days
+11043,MUMBAI LTT - MADURAI Exp,False,False,False,False,True,False,False,1
+11044,MADURAI - MUMBAI LTT Exp,False,False,False,False,False,True,False,1
+06301,Nagercoil-Mangalore Special,True,True,True,True,True,True,True,7
+06302,Mangalore-Nagercoil Special,True,True,True,True,True,True,True,7
+06591,Yesvantpur-Hosur Passenger Special,True,True,True,True,True,True,False,6
+06592,Hosur-Yesvantpur Passenger,True,True,True,True,True,True,False,6
+06594,Hosur-Yesvantpur Passenger Special,True,True,True,True,True,True,False,6
+06617,Coimbatore-Nagercoil Special,True,True,True,True,True,True,True,7
+06618,Nagercoil-Coimbatore Special,True,True,True,True,True,True,True,7
+06837,Karaikkudi Manamadurai Passenger,True,True,True,True,True,True,True,7
+06838,Manamadurai Karaikkudi Passenger,True,True,True,True,True,True,True,7
+06839,Tiruchirappalli Karaikkudi Passenger Special,True,True,True,True,True,True,True,7
+06840,Karaikkudi-Tiruchirappalli Passenger Special,True,True,True,True,True,True,True,7
+40005,Chennai Beach Tambaram EMU,True,True,True,True,True,True,True,7
+12084,Coimbatore-Mayiladuturai Jan Shatabdi,True,True,True,True,True,True,True,7
+40007,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+56320,Coimbatore Nagercoil Passenger,True,True,True,True,True,True,True,7
+11014,Coimbatore Mumbai LTT Express,True,True,True,True,True,True,True,7
+40013,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+56304,Nagercoil Kottayam Passenger,True,True,True,True,True,True,True,7
+12083,Mayiladuturai-Coimbatore Jan Shatabdi,True,True,True,True,True,True,True,7
+40029,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40031,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+56041,Tirupati-Pondicherry Passenger,True,True,True,True,True,True,True,7
+40001,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+40003,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+40009,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+12654,Mangalore Tiruchirappalli Weekly Superfast Express,True,True,True,True,True,True,True,7
+12664,Tiruchirappalli-Howrah Express,False,True,False,False,True,False,False,2
+40011,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+12631,CHENNAI EGMORE - TIRUNELVELI Nellai SF Exp,True,True,True,True,True,True,True,7
+12632,TIRUNELVELI - CHENNAI EGMORE Nellai SF Exp,True,True,True,True,True,True,True,7
+12634,KANNIYAKUMARI - CHENNAI EGMORE SF Exp,True,True,True,True,True,True,True,7
+12642,D H NIZAMUDDIN - KANYAKUMARI Thirukkural Exp,True,False,False,False,False,True,False,2
+12647,Kongu Express,False,False,False,False,False,False,True,1
+12648,Kongu Express,False,False,True,False,False,False,False,1
+12659,Gurudev Express,False,False,False,False,False,False,True,1
+12660,Shalimar-Nagercoil Gurudev Express,False,False,True,False,False,False,False,1
+12667,CHENNAI EGMORE - NAGERCOIL SF Exp,False,False,False,True,False,False,False,1
+12668,NAGERCOIL - CHENNAI EGMORE SF Exp,False,False,False,False,True,False,False,1
+12677,Bangalore City - Ernakulam Intercity SF Express,True,True,True,True,True,True,True,7
+12678,Ernakulam-BangaloreCity Intercity Express,True,True,True,True,True,True,True,7
+40015,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+12666,KANYAKUMARI - KOL HOWRAH Weekly Exp,False,False,False,False,False,True,False,1
+12671,Nilgiri (Blue Mountain) Express,True,True,True,True,True,True,True,7
+12672,Nilgiri (Blue Mountain) Express,True,True,True,True,True,True,True,7
+12690,NAGERCOIL - CHENNAI SF Exp,False,False,False,False,False,False,True,1
+12693,CHENNAI EGMORE - TUTICORIN Pearl City SF Exp,True,True,True,True,True,True,True,7
+12694,TUTICORIN - CHENNAI EGMORE Pearl City SF Exp,True,True,True,True,True,True,True,7
+40045,Chennai Beach TambaramEMU,True,True,True,True,True,True,True,7
+12789,Rameswaram Kanyakumari SF Express,False,True,False,False,True,False,False,2
+12790,Kanyakumari Rameswaram SF Express,False,False,True,False,False,True,False,2
+12793,Chennai Egmore Madurai BI-Weekly Superfast Express,True,True,True,True,True,True,True,7
+12794,Madurai Chennai Egmore BI-Weekly Superfast Express,True,True,True,True,True,True,True,7
+40017,Chennai Beach Tambaram EMU(12 Car),True,True,True,True,True,True,True,7
+12787,Bilaspur Tirunelveli SF Express,True,True,True,True,False,True,False,5
+12788,Tirunelveli Bilaspur SF Express,False,True,True,True,True,False,True,5
+40019,Chennai Beach Tambaram EMU,True,True,True,True,True,True,True,7
+12897,Puducherry-Bhubaneswar Express,True,True,True,True,True,True,True,7
+12898,Bhubaneswar-Puducherry Superfast Express,True,True,True,True,True,True,True,7
+40025,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40027,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40033,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40055,Chennai Beach TambaramEMU,True,True,True,True,True,True,True,7
+12997,Tirunelveli - Hapa (Biweekly) SF Express,True,True,True,True,True,True,True,7
+12998,Hapa-Tirunelveli Express,True,True,True,True,True,True,True,7
+40035,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40059,Chennai Beach TambaramEMU,True,True,True,True,True,True,True,7
+40037,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40039,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40041,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40043,Chennai Beach TambaramEMU,True,True,True,True,True,True,True,7
+40047,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40049,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40051,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40053,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+56842,Erode Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+40057,Chennai Beach TambaramEMU (12 car),True,True,True,True,True,True,True,7
+40107,Chennai Beach Tambaram EMU,True,True,True,True,True,True,True,7
+40555,Chennai Beach Chengalpet Semi Fast EMU,True,True,True,True,True,True,True,7
+41057,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41501,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+15905,KANNIYAKUMARI - DIBRUGARH Vivek Exp,True,True,True,True,True,True,True,7
+15906,DIBRUGARH - KANNIYAKUMARI Vivek Exp,True,True,True,True,True,True,True,7
+15930,DIBRUGARH - CHENNAI EGMORE Weekly Exp,True,False,False,False,False,False,False,1
+16108,Mangalore Chennai Egmore Express,True,True,True,True,True,True,True,7
+16115,Chennai Egmore Puducherry Express,True,True,True,True,True,True,True,7
+16116,Puducherry Chennai Express,True,True,True,True,True,True,True,7
+16127,CHENNAI EGMORE - GURUVAYUR Exp,True,True,True,True,True,True,True,7
+16128,GURUVAYUR - CHENNAI EGMORE Exp,True,True,True,True,True,True,True,7
+16175,Kamban Express,True,True,True,True,True,True,True,7
+16176,Kamban Express,True,True,True,True,True,True,True,7
+16177,Rock Fort Express,True,True,True,True,True,True,True,7
+16178,Rock Fort (Malai Kottai) Express,True,True,True,True,True,True,True,7
+16179,Mannai Express,True,True,True,True,True,True,True,7
+16180,Mannai Express,True,True,True,True,True,True,True,7
+16231,Mayiladuturai Mysore Express,True,True,True,True,True,True,True,7
+16232,Mysore Mayiladuturai Express,True,True,True,True,True,True,True,7
+16233,Mayiladuturai Tiruchirappalli Express,True,True,True,True,True,True,True,7
+16234,Tiruchchirapalli Mayiladuturai Express,True,True,True,True,True,True,True,7
+16317,Himsagar Express,False,False,False,False,True,False,False,1
+16318,Himsagar Express,True,False,False,False,False,False,False,1
+16318-Slip,Himsagar Express Slip,True,True,True,True,True,True,True,7
+16335,GANDHIDHAM - NAGERCOIL Weekly Exp,False,False,False,False,True,False,False,1
+16336,NAGERCOIL - GANDHIDHAM Weekly Exp,False,True,False,False,False,False,False,1
+16339,MUMBAI CST - NAGERCOIL Exp,False,True,True,True,False,True,False,4
+16340,NAGERCOIL - MUMBAI CST Exp,True,True,True,False,True,False,False,4
+16381,Mumbai CST - Kanyakumari Express,True,True,True,True,True,True,True,7
+16382,Kanniyakumari-Mumbai CST Express,True,True,True,True,True,True,True,7
+16527,Yesvantpur - Kannur Express,True,True,True,True,True,True,True,7
+16351,MUMBAI CST - NAGERCOIL Balaji Exp,True,False,False,False,True,False,False,2
+16525,KANNIYAKUMARI - BANGALORE Island Exp,True,True,True,True,True,True,True,7
+16528,Kannur - Yeshvantpur Express,True,True,True,True,True,True,True,7
+16537,Bangalore-Nagercoil Weekly Express,True,True,True,True,True,True,True,7
+16538,Nagercoil-Bangalore Express,True,True,True,True,True,True,True,7
+16605,Eranad Express,True,True,True,True,True,True,True,7
+16606,Eranad Express,True,True,True,True,True,True,True,7
+16609,Nagercoil-Coimbatore Express,True,True,True,True,True,True,True,7
+16610,Coimbatore-Nagercoil Express,True,True,True,True,True,True,True,7
+16612,Coimbatore Tuticorin Link Express,True,True,True,True,True,True,True,7
+16688-Slip,Navyug Express Slip,True,True,True,True,True,True,True,7
+16702,Rameswaram-Chennai Egmore Express,True,True,True,True,True,True,True,7
+16713,Setu Express,True,True,True,True,True,True,True,7
+16714,Setu Express,True,True,True,True,True,True,True,7
+16731,Tuticorin Mysore Express,True,True,True,True,True,True,True,7
+16735,Chendhur Express,True,True,True,True,True,True,True,7
+16853,Cholan Express (Day Express),True,True,True,True,True,True,True,7
+16611,Tuticorin Coimbatore Link Express,True,True,True,True,True,True,True,7
+16724,TRIVANDRUM - CHENNAI EGMORE Anantapuri Exp,True,True,True,True,True,True,True,7
+16732,Mysore-Tuticorin Express,True,True,True,True,True,True,True,7
+16733,Rameswaram-Okha Express,False,False,False,False,True,False,False,1
+16734,Okha-Rameswaram Express,False,True,False,False,False,False,False,1
+16736,Chendhur Express,True,True,True,True,True,True,True,7
+16779,TIRUPATI - RAMESWARAM Exp,True,False,False,False,True,True,False,3
+16780,RAMESWARAM - TIRUPATI Exp,False,False,False,True,True,False,True,3
+16787,TIRUNELVELI - KATRA Exp,True,False,False,False,False,False,False,1
+16788,JAMMU ERODE - TIRUNELVELI Link Exp,False,False,False,True,False,False,False,1
+16854,Cholan Express( Day Express),True,True,True,True,True,True,True,7
+16861,Tiruturaipudi Karaikkudi Express,False,False,False,False,False,False,True,1
+16862,Karaikkudi Tiruturaipudi Express,True,False,False,False,False,False,False,1
+16865,Tea Garden Express,True,True,True,True,True,True,True,7
+16866,Tea Garden Express,True,True,True,True,True,True,True,7
+17315,VASCO DA GAMA - VELANKANNI Weekly Exp,True,False,False,False,False,False,False,1
+17316,VELANKANNI - VASCO DA GAMA Weekly Exp,False,True,False,False,False,False,False,1
+17643,Circar Express,False,True,True,False,False,True,True,4
+17644,Circar Express,True,True,False,False,True,True,False,4
+56014,Vellore Cantt-Arakkonam Passenger,True,True,True,True,True,True,True,7
+12663,Howrah-Tiruchirappalli Express,False,False,False,True,False,False,True,2
+18495,Rameswaram-Bhubaneswar Express,True,True,True,True,True,True,True,7
+18496,Bhubaneswar-Rameswaram Weekly Express,True,True,True,True,True,True,True,7
+16526,BANGALORE - KANNIYAKUMARI Island Exp,True,True,True,True,True,True,True,7
+19567,TUTICORIN - OKHA Exp,False,False,False,False,False,False,True,1
+19568,OKHA - TUTICORIN Exp,False,False,False,False,True,False,False,1
+22403,Puducherry-New Delhi SF Express,False,False,True,False,False,False,False,1
+40021,Chennai Beach PallavaramEMU,True,True,True,True,True,True,True,7
+40023,Chennai Beach St. Thomas Mount Fast EMU,True,True,True,True,True,True,True,7
+40501,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40503,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40505,Chennai Beach Chengulpet EMU(12 car),True,True,True,True,True,True,True,7
+40507,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40509,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40511,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40513,Chennai Beach Chengulpet EMU(12 car),True,True,True,True,True,True,True,7
+12665,HOWRAH - KANNIYAKUMARI SF Exp,True,False,False,False,False,False,False,1
+16352,NAGERCOIL - MUMBAI CST Balaji Exp,False,False,False,True,False,False,True,2
+16723,CHENNAI EGMORE - TRIVANDRUM Anantapuri Exp,True,True,True,True,True,True,True,7
+40515,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40517,Chennai Beach Chengulpet EMU(12 car),True,True,True,True,True,True,True,7
+40519,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40701,Chennai Beach Tirumalpur EMU,True,True,True,True,True,True,True,7
+40705,Chennai Beach Tirumalpur local,True,True,True,True,True,True,True,7
+40707,Chennai Beach Tirumalpur Fast EMU,True,True,True,True,True,True,True,7
+40711,Chennai Beach Tirumalpur Semi Fast EMU,True,True,True,True,True,True,True,7
+41001,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41003,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41005,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41007,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41009,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41011,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41013,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41015,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41017,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41019,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41023,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41025,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41027,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41029,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41031,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41033,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41035,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41037,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41039,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41041,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41043,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41045,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41047,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41049,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41051,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41053,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41055,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+40516,Chengulpet Chennai Beach Semi Fast EMU (12 Car),True,True,True,True,True,True,True,7
+40518,Chengulpet Chennai Beach Semi Fast EMU (12 Car),True,True,True,True,True,True,True,7
+40520,Chengulpet Chennai Beach Semi Fast EMU (12 Car),True,True,True,True,True,True,True,7
+40521,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40522,Chengulpet Chennai Beach Semi Fast EMU (12 Car),True,True,True,True,True,True,True,7
+40523,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40524,Chengulpet Chennai Beach EMU,True,True,True,True,True,True,True,7
+40526,Chengulpet Chennai Beach Fast EMU,True,True,True,True,True,True,True,7
+40601,Chennai Beach Chengulpet EMU,True,True,True,True,True,True,True,7
+40704,Tirumalpur Chennai Beach Fast EMU,True,True,True,True,True,True,True,7
+40706,Tirumalpur Chennai Beach Fast EMU,True,True,True,True,True,True,True,7
+41059,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41063,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41067,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41069,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41071,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41073,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41075,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41077,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41079,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41081,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41083,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41085,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41087,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41089,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41091,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41093,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41095,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41097,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41099,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41101,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41103,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41105,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41107,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41109,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41111,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41113,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41115,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41117,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41119,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41121,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41123,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41064,VLCY MSB LOCAL,True,True,True,True,True,True,True,7
+41066,Velachery Chennai Local,True,True,True,True,True,True,True,7
+41112,Velachery Chennai Beach Passenger,True,True,True,True,True,True,True,7
+41125,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41127,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41129,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41131,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41133,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41505,Chennai Beach Velachery Sunday EMU,True,True,True,True,True,True,True,7
+41507,Chennai Beach Velachery Sunday EMU,True,True,True,True,True,True,True,7
+43892,Pattabiram East Avadi EMU,True,True,True,True,True,True,True,7
+22404,New Delhi-Puducherry SF Exp,False,False,False,False,False,False,True,1
+43891,Avadi Pattabiram East EMU,True,True,True,True,True,True,True,7
+56006,Chengalpattu Arakkonam Passenger,True,True,True,True,True,True,True,7
+56003,Arakkonam Chengalpattu Passenger,True,True,True,True,True,True,True,7
+56005,Arakkonam Chengulpattu Passenger,True,True,True,True,True,True,True,7
+56009,Arakkonam Vellore Cantt Passenger,True,True,True,True,True,True,True,7
+56010,Vellore Cantt. Arakkonam Passenger,True,True,True,True,True,True,True,7
+56013,Arakkonam-Vellore Cantt Passenger,True,True,True,True,True,True,True,7
+56037,Chennai Pondicherry Passenger,True,True,True,True,True,True,True,7
+56038,Pondicherry Chennai Passenger,True,True,True,True,True,True,True,7
+56039,Kumbakonam Thanjavur Passenger,True,True,True,True,True,True,True,7
+56040,Thanjavur Kumbakonam Passenger,True,True,True,True,True,True,True,7
+56042,Puducherry-Tirupati Passenger,True,True,True,True,True,True,True,7
+56045,Nagercoil Cape Passenger,True,True,True,True,True,True,True,7
+56046,Kanyakumari Nagercoil Passenger,True,True,True,True,True,True,True,7
+56136,Mettupalayam-Ooty Passenger,True,True,True,True,True,True,True,7
+56137,Ooty-Mettupalayam Passenger,True,True,True,True,True,True,True,7
+56139,Coonoor Passenger,True,True,True,True,True,True,True,7
+56140,Udagamandalam Coonoor Passenger,True,True,True,True,True,True,True,7
+56141,Coonoor Udagamandalam Passenger,True,True,True,True,True,True,True,7
+56142,(Ooty)Udagamandalam Coonoor Passenger,True,True,True,True,True,True,True,7
+56143,Udhagamandalam Passenger,True,True,True,True,True,True,True,7
+56144,Coimbatore Mettupalaiyam Passenger,True,True,True,True,True,True,True,7
+56145,Mettupalaiyam Coimbatore Passenger,True,True,True,True,True,True,True,7
+56146,Coimbatore-Mettupalayam Passenger,True,True,True,True,True,True,True,7
+56147,Mettupalayam-Coimbatore Passenger,True,True,True,True,True,True,True,7
+56148,CoimbatoreMettupalayam Passenger,True,True,True,True,True,True,True,7
+56149,MettupalayamCoimbatore Passenger,True,True,True,True,True,True,True,7
+56150,CoimbatoreMettupalayam Passenger,True,True,True,True,True,True,True,7
+56151,MettupalayamCoimbatore Passenger,True,True,True,True,True,True,True,7
+56004,Chengalpattu Arakkonam Passenger,True,True,True,True,True,True,True,7
+56241,Salem Yesvantpur passenger,True,True,True,True,True,True,True,7
+56242,Yesvantpur Salem passenger,True,True,True,True,True,True,True,7
+56310,Nagercoil Tiruvananthapuram Passenger,True,True,True,True,True,True,True,7
+56311,Tiruvananthapuram Nagercoil Passenger,True,True,True,True,True,True,True,7
+56312,Tirunelveli Nagercoil Passenger,True,True,True,True,True,True,True,7
+56313,Tiruvananthapuram Nagercoil Passenger,True,True,True,True,True,True,True,7
+56315,Tiruvananthapuram Nagercoil Passenger,True,True,True,True,True,True,True,7
+56316,Nagercoil Tiruvananthapuram Passenger,True,True,True,True,True,True,True,7
+56317,Kochuveli Nagercoil Passenger,True,True,True,True,True,True,True,7
+56318,Nagercoil Kochuveli Passenger,True,True,True,True,True,True,True,7
+56319,Nagercoil Coimbatore Passenger,True,True,True,True,True,True,True,7
+56321,Kanyakumari Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56325,Nagercoil Cape Passenger,True,True,True,True,True,True,True,7
+56331,Punalur Kollam Passenger,True,True,True,True,True,True,True,7
+56332,Kollam Punalur Passenger,True,True,True,True,True,True,True,7
+56333,Punalur Kollam Passenger,True,True,True,True,True,True,True,7
+56334,Kollam Punalur Passenger,True,True,True,True,True,True,True,7
+56335,Punalur Kollam Passenger,True,True,True,True,True,True,True,7
+56336,Kollam Punalur Passenger,True,True,True,True,True,True,True,7
+56337,Punalur Kollam Passenger,True,True,True,True,True,True,True,7
+56338,Kollam Punalur Passenger,True,True,True,True,True,True,True,7
+56513,Salem Bangalore passenger,True,True,True,True,True,True,True,7
+56514,Bangalore Salem Passenger,True,True,True,True,True,True,True,7
+56527,Kanyakumari Nagercoil Passenger,True,True,True,True,True,True,True,7
+56528,Nagercoil Kanyakumari Passenger,True,True,True,True,True,True,True,7
+56700,Madurai-Kollam Passenger,True,True,True,True,True,True,True,7
+56701,Madurai Passenger,True,True,True,True,True,True,True,7
+56712,Trichy Nagore Passenger,True,True,True,True,True,True,True,7
+56714,Tiruchirapalli Nagore Passenger,True,True,True,True,True,True,True,7
+56806,Tiruchchirapalli Cuddalore Port Passenger,True,True,True,True,True,True,True,7
+56812,Tiruchchirapalli Mayiladuturai Passenger,True,True,True,True,True,True,True,7
+56821,MAYILADUTURAI - DINDIGUL PASSENGER,True,True,True,True,True,True,True,7
+56824,Tiruchchirapalli Mayiladuturai Passenger,True,True,True,True,True,True,True,7
+56826,Tirnunelveli Erode Passenger,True,True,True,True,True,True,True,7
+56829,Tiruchchirapalli Rameswaram Passenger,True,True,True,True,True,True,True,7
+56711,Nagore Trichy Passenger,True,True,True,True,True,True,True,7
+56713,Nagore Trichy Passenger,True,True,True,True,True,True,True,7
+56721,Madurai Rameswaram Passenger,True,True,True,True,True,True,False,6
+56722,Rameswaram Madurai Passenger,True,True,True,True,True,True,False,6
+56724,Rameswaram Madurai Passenger,True,True,True,True,True,True,True,7
+56725,Madurai Rameswaram Passenger,True,True,True,True,True,True,True,7
+56726,Rameswaram Madurai Passenger,True,True,True,True,True,True,True,7
+56761,Tirunelveli Tiruchendur Passenger,True,True,True,True,True,True,True,7
+56762,Tiruchendur Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56763,Tirunelveli Tiruchendur Passenger,True,True,True,True,True,True,True,7
+56764,Tiruchendur Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56765,Tirunelveli Tiruchendur Passenger,True,True,True,True,True,True,True,7
+56766,Tiruchendur Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56767,Tuticorin Tiruchendur Passenger,True,True,True,True,True,True,True,7
+56768,Tiruchendur Tuticorin Passenger,True,True,True,True,True,True,True,7
+56805,Cuddalore Port Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+56811,Mayiladuturai Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+56822,DINDIGUL - MAYILADUTURAI PASSENGER,True,True,True,True,True,True,True,7
+56823,Mayiladuturai Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+56827,Tuticorin Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56828,Tirunelveli Tuticorin Passenger,True,True,True,True,True,True,True,7
+56830,Rameswaram Trichy Passenger,True,True,True,True,True,True,True,7
+56861,Villupuram-Puducherry Passenger,True,True,True,True,True,True,True,7
+56863,Villupuram-Puducherry Passenger,True,True,True,True,True,True,True,7
+56865,Puducherry-Villupuram Passenger,True,True,True,True,True,True,True,7
+56873,Villupuram Mayiladuthurai Passenger,True,True,True,True,True,True,True,7
+56877,Villupuram-Mayiladuthurai Passenger,True,True,True,True,True,True,True,7
+56833,Cuddalore Vriddhachalam Passenger,True,True,True,True,True,False,True,6
+56841,Tiruchchirapalli Erode Passenger,True,True,True,True,True,True,True,7
+56843,Tiruchchirapalli Erode Passenger,True,True,True,True,True,True,True,7
+56847,Trichy Palakkad Town Passenger,True,True,True,True,True,True,True,7
+56848,Palghat Town Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+56851,Nagore Trichy Passenger,True,True,True,True,True,True,True,7
+56852,Trichy Nagore Passenger,True,True,True,True,True,True,True,7
+56862,Puducherry-Villupuram Passenger,True,True,True,True,True,True,True,7
+56864,Puducherry-Villupuram Passenger,True,True,True,True,True,True,True,7
+56866,Puducherry-Villupuram Passenger,True,True,True,True,True,True,True,7
+56874,Mayiladuthurai Villupuram Passenger,True,True,True,True,True,True,True,7
+56878,Mayiladuthurai-Villupuram Passenger,True,True,True,True,True,True,True,7
+56890,Tiruturaipdi Tiruvarur Passenger,True,True,True,True,True,True,True,7
+56891,Thiruvarur Karaikkudi Passenger,True,True,True,True,True,True,True,7
+56892,Karaikkudi Thiruvarur Passenger,True,True,True,True,True,True,True,7
+56893,Thiruvarur Karaikkudi Passenger,True,True,True,True,True,True,True,7
+56894,Karaikkudi Thiruvarur Passenger,True,True,True,True,True,True,True,7
+12689,CHENNAI CENTRAL - NAGERCOIL SF Exp,False,False,False,False,True,False,False,1
+17651,Chennai Egmore Kacheguda Express,False,True,True,False,False,True,True,4
+56834,Vriddhachalam Cuddalore Passenger,True,True,True,True,True,True,False,6
+56825,Erode Tirunelveli Passenger,True,True,True,True,True,True,True,7
+56844,Erode-Tiruchchirapalli Passenger,True,True,True,True,True,True,True,7
+06593,Yesvantpur-Hosur Passenger Special,True,True,True,True,True,True,False,6
+11013,Mumbai LTT-Coimbatore Express,True,True,True,True,True,True,True,7
+12257,Yesvantapur Kochuveli Garib Rath Express,True,True,True,True,True,True,True,7
+12258,Kochuveli-Yesvantpur Garib Rath,True,True,True,True,True,True,True,7
+12633,CHENNAI EGMORE - KANNIYAKUMARI SF Exp,True,True,True,True,True,True,True,7
+12653,Tiruchirappalli Mangalore Weekly Superfast Express,True,True,True,True,True,True,True,7
+12641,KANYAKUMARI - D H NIZAMUDDIN Thirukkural Exp,False,False,True,False,True,False,False,2
+12867,Howrah-Puducherry Express,False,False,False,False,False,False,True,1
+12868,Puducherry-Howrah (Aurobindo) Express,False,False,True,False,False,False,False,1
+16107,Chennai Egmore-Mangalore Express,True,True,True,True,True,True,True,7
+16701,Chennai Egmore-Rameshwaram Express,True,True,True,True,True,True,True,7
+41503,Chennai Beach Velachery Sunday EMU,True,True,True,True,True,True,True,7
+41021,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+41065,Chennai Beach Velachery EMU,True,True,True,True,True,True,True,7
+40514,Chengulpet Chennai Beach Semi Fast EMU (12 Car),True,True,True,True,True,True,True,7
+56889,Tiruvarur Tiruturaipudi Passenger,True,True,True,True,True,True,True,7
+56138,Coonoor Udagamandalam Passenger,True,True,True,True,True,True,True,7
+56723,Madurai Rameswaram Passenger,True,True,True,True,True,True,True,7
